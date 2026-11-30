@@ -1,0 +1,12 @@
+{
+  "name": "tripo3d-marketplace",
+  "description": "Tripo3D 3D 모델 제작 파이프라인",
+  "owner": { "name": "woojin0711-maker" },
+  "plugins": [
+    {
+      "name": "tripo3d",
+      "source": "./",
+      "description": "조사, 컨셉 이미지, 파트 분할 시트를 거쳐 Tripo Studio에서 3D 모델을 만들고 가공하는 스킬"
+    }
+  ]
+}
